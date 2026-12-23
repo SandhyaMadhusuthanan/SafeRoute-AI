@@ -1,0 +1,6 @@
+{
+  "name": "SafeRoute AI",
+  "description": "A premium crowd-powered disaster mapping and flood prediction platform featuring real-time safe route navigation, SOS emergency services, live sensor data, and community hazard reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
